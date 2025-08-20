@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Currency Converter</string>
+    <string name="hint_valor">Digite o valor</string>
+    <string name="label_de">De</string>
+    <string name="label_para">Para</string>
+    <string name="btn_converter">Converter</string>
+    <string name="resultado_placeholder">Resultado aparecerá aqui</string>
+
+    <string-array name="currencies">
+        <item>BRL</item>
+        <item>USD</item>
+        <item>EUR</item>
+        <item>GBP</item>
+        <item>JPY</item>
+    </string-array>
+</resources>
